@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Addin Type="Standard">
+  <ClassId>{436CA856-4DCB-4B75-A919-26417546A388}</ClassId>
+  <ClientId>{436CA856-4DCB-4B75-A919-26417546A388}</ClientId>
+  <DisplayName>AV Tools</DisplayName>
+  <Description>Modelování, výkresy a navigace pro Autodesk Inventor 2027</Description>
+  <Assembly>AVInventor.dll</Assembly>
+  <SupportedSoftwareVersionGreaterThan>30..</SupportedSoftwareVersionGreaterThan>
+  <LoadOnStartUp>1</LoadOnStartUp>
+  <LoadBehavior>0</LoadBehavior>
+  <UserUnloadable>1</UserUnloadable>
+  <Hidden>0</Hidden>
+  <UserInterfaceVersion>1</UserInterfaceVersion>
+</Addin>
